@@ -13,6 +13,8 @@
 <meta name="robots" content="index, follow, max-image-preview:large">
 
 <link rel="canonical" href="https://raonerentals.github.io/">
+<link rel="icon" type="image/png" href="raone-logo.png">
+<link rel="apple-touch-icon" href="raone-logo.png">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="RAONE RENTALS">
@@ -305,17 +307,23 @@ nav button.on,nav button:hover{background:#d6a84f;color:#10283a;border-color:#f5
   .banner svg{display:none}
   .section-head{margin-top:14px}
 }
+/* Official Use: CEO and Admin login at the bottom */
+#official{margin-top:12px;text-align:center}
+#official summary{cursor:pointer;font-weight:800}
+#official #ceo,#official #adm2{position:static;width:100%;margin:8px 0 0;padding:12px;text-align:center}
 </style>
 <script src="https://checkout.razorpay.com/v1/checkout.js"></script></head><body>
 <header class="banner"><button id="adm" data-go="who" data-nav>Login / Register</button>
-<button id="ceo" data-go="admin" data-nav>CEO</button>
-<button id="adm2" data-go="alogin" data-nav>Admin</button>
-<svg viewBox="0 0 56 40" aria-hidden="true"><path d="M28 0 56 22h-8v18H34V27H22v13H8V22H0z"/></svg>
+<img src="raone-logo.png" alt="RAONE RENTALS logo" width="96" height="96" style="display:block;border-radius:50%;margin:44px 0 10px">
 <h1>RAONE RENTALS</h1><p>Homes, cars and bikes for rent across India.</p></header>
 <main class="wrap"><div id="app">Loading...</div> 
-<div class="panel">Help desk: <a href="tel:9652729260">9652729260</a><br><a href="mailto:rameshantony99@gmail.com">rameshantony99@gmail.com</a><p>Vidyanagar, Karimnagar, Telangana 505001</p><p><a href="https://raonerentals.github.io/about.html" target="_top">About Us</a> · <a href="https://raonerentals.github.io/contact.html" target="_top">Contact Us</a> · <a href="https://raonerentals.github.io/pricing.html" target="_top">Pricing</a> · <a href="https://raonerentals.github.io/terms.html" target="_top">Terms & Conditions</a> · <a href="https://raonerentals.github.io/privacy.html" target="_top">Privacy Policy</a> · <a href="https://raonerentals.github.io/refund.html" target="_top">Refund & Cancellation</a></p><button type="button" id="share" class="alt">Share RAONE RENTALS</button></div></main>
+<div class="panel">Help desk: <a href="tel:9652729260">9652729260</a><br><a href="mailto:rameshantony99@gmail.com">rameshantony99@gmail.com</a><p>Vidyanagar, Karimnagar, Telangana 505001</p><p><a href="https://raonerentals.github.io/about.html" target="_top">About Us</a> · <a href="https://raonerentals.github.io/contact.html" target="_top">Contact Us</a> · <a href="https://raonerentals.github.io/pricing.html" target="_top">Pricing</a> · <a href="https://raonerentals.github.io/terms.html" target="_top">Terms & Conditions</a> · <a href="https://raonerentals.github.io/privacy.html" target="_top">Privacy Policy</a> · <a href="https://raonerentals.github.io/refund.html" target="_top">Refund & Cancellation</a></p><button type="button" id="share" class="alt">Share RAONE RENTALS</button><details id="official"><summary>Official Use</summary><button type="button" id="ceo" data-go="admin" data-nav>CEO</button><button type="button" id="adm2" data-go="alogin" data-nav>Admin</button></details></div></main>
 <a id="callcare" href="tel:+919652729260" style="position:fixed;right:14px;bottom:calc(82px + env(safe-area-inset-bottom));z-index:25;background:#087c68;color:#fff;font-weight:800;padding:12px 18px;border-radius:999px;box-shadow:0 8px 22px #0005;text-decoration:none">📞 Customer Service</a>
 <p id="msg" role="status"></p>
+<script>
+// If the device cannot place calls, still show the number and a WhatsApp link
+document.getElementById('callcare').addEventListener('click',()=>{document.getElementById('msg').innerHTML='Customer Service: <b>9652729260</b> &nbsp; <a href="https://wa.me/919652729260" target="_blank" rel="noopener" style="color:#ffdc8c">WhatsApp</a> &nbsp; <span role="button" onclick="this.parentNode.textContent=\'\'" style="cursor:pointer">✕</span>'});
+</script>
 <nav id="bottomNav" aria-label="Main navigation"><button type="button" id="navMain">Main Menu</button><button type="button" id="navBack">Back</button></nav>
 <script>
 // To use on GitHub Pages, put the Web App /exec URL here
@@ -429,7 +437,7 @@ return r==='admin'?ceo:(r?go('👤 My Account (Wallet / Refer)','acct'):'')+catT
 function tick(){if(!S.end)return;const t=Math.round((S.end-Date.now())/1000);if(t<=0){if(!busy){S.end=0;call('view')}return}if($('timer'))$('timer').textContent=Math.floor(t/60)+':'+String(t%60).padStart(2,'0')}
 setInterval(tick,1000);
 function list(){$('list').innerHTML=S.homes.filter(h=>(page!=='cat'||h.cat===cat)&&(!fstate||stateOf(h.district)===fstate)&&(!dist||h.district===dist)).map(card).join('')||'<p>No listings here yet.</p>'}
-function draw(){$('adm').style.display=$('adm2').style.display=$('ceo').style.display=S.role?'none':'block';$('app').innerHTML=(S.end?'<div class="panel">⏱ <b id="timer"></b> left · '+S.pass.left+' more numbers</div>':'')+view();tick();
+function draw(){$('adm').style.display=$('adm2').style.display=$('ceo').style.display=S.role?'none':'block';$('official').style.display=S.role?'none':'block';$('app').innerHTML=(S.end?'<div class="panel">⏱ <b id="timer"></b> left · '+S.pass.left+' more numbers</div>':'')+view();tick();
 $('navMain').classList.toggle('on',page==='home');$('navBack').classList.toggle('on',page!=='home');
 $('navMain').onclick=()=>{page='home';cat='';want='';draw();window.scrollTo(0,0)};
 $('navBack').onclick=()=>{if(page==='detail'&&cat){page='cat'}else{page='home';cat=''}want='';draw();window.scrollTo(0,0)};
