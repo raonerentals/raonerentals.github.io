@@ -255,10 +255,7 @@ nav button.on,nav button:hover{background:#d6a84f;color:#10283a;border-color:#f5
 <button id="adm2" data-go="alogin" data-nav>Admin</button>
 <svg viewBox="0 0 56 40" aria-hidden="true"><path d="M28 0 56 22h-8v18H34V27H22v13H8V22H0z"/></svg>
 <h1>RAONE RENTALS</h1><p>Homes, cars and bikes for rent across India.</p></header>
-<main class="wrap"><div id="app">Loading...</div>
-<section class="panel"><h2>Houses, Cars and Bikes for Rent Across India</h2>
-<p>RAONE RENTALS is a listing site for rooms, houses, shops, offices, land, cars, bikes and scooters on rent. Search by state and district. Owners can post free, and tenants can contact owners after login.</p>
-<p lang="te">అద్దె ఇల్లు, రూమ్, షాప్, కారు, బైక్ కోసం మీ రాష్ట్రం, జిల్లా ఎంచుకుని వెతకండి. యజమానులు ఉచితంగా పోస్ట్ చేయవచ్చు.</p></section> 
+<main class="wrap"><div id="app">Loading...</div> 
 <div class="panel">Help desk: <a href="tel:9652729260">9652729260</a><br><a href="mailto:rameshantony99@gmail.com">rameshantony99@gmail.com</a><p>Vidyanagar, Karimnagar, Telangana 505001</p><p><a href="https://raonerentals.github.io/about.html" target="_top">About Us</a> · <a href="https://raonerentals.github.io/contact.html" target="_top">Contact Us</a> · <a href="https://raonerentals.github.io/pricing.html" target="_top">Pricing</a> · <a href="https://raonerentals.github.io/terms.html" target="_top">Terms & Conditions</a> · <a href="https://raonerentals.github.io/privacy.html" target="_top">Privacy Policy</a> · <a href="https://raonerentals.github.io/refund.html" target="_top">Refund & Cancellation</a></p><button type="button" id="share" class="alt">Share RAONE RENTALS</button></div></main>
 <a id="callcare" href="tel:+919652729260" style="position:fixed;right:14px;bottom:calc(82px + env(safe-area-inset-bottom));z-index:25;background:#087c68;color:#fff;font-weight:800;padding:12px 18px;border-radius:999px;box-shadow:0 8px 22px #0005;text-decoration:none">📞 Customer Service</a>
 <p id="msg" role="status"></p>
@@ -332,7 +329,7 @@ $('extra').innerHTML=chart('Visitors and reach',[['Total visits',t.visits],['Uni
 function form(reg){const admin=page==='admin'||page==='alogin';return '<div class="panel"><h2>'+(page==='admin'?'CEO Login':admin?'Admin Login':reg?'Register':'Login')+'</h2>'+(reg?field('name','Your name')+field('ref','Referral code (if any)'):'')+(admin?'':field('phone','10-digit phone','tel'))+field('pass','Password','password')+'<button id="send">'+(reg?'Register':'Login')+'</button>'+(admin?'':go(reg?'Have an account? Login':'Create new account',reg?'login':'reg','alt')+(reg?'':go('Forgot password?','forgot','alt')))+'</div>'}
 function view(){const r=S.role;
 if(page==='detail'){const h=S.homes.find(x=>x.id===sel);if(h)return detail(h);page='home'}
-if(page==='cat'&&CAT[cat]){const c=CAT[cat],give='➕ Rent ki ivvandi (Owner)',take='🔍 Rent ki kavali (Tenant)';let top='';
+if(page==='cat'&&CAT[cat]){const c=CAT[cat],give='➕ Give on rent (Owner)',take='🔍 Take on rent (Tenant)';let top='';
 if(!r)top=go(give,'auth','','data-who="owner"')+go(take,'auth','alt','data-who="tenant"');
 else if(r==='owner')top=go(give,'add')+'<button class="alt" data-switch="tenant">'+take+' - switch account</button>';
 else if(r==='tenant')top='<button data-switch="owner">'+give+' - switch account</button>';
