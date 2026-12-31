@@ -339,7 +339,7 @@ const stateOf=d=>String(d||'').includes(', ')?String(d).split(', ').pop():'Telan
 const full=d=>String(d||'').includes(', ')?d:d+', Telangana';
 const distOpts=(st,first)=>'<option value="">'+first+'</option>'+(STATES[st]||[]).map(d=>'<option value="'+esc(st==='Telangana'?d:d+', '+st)+'">'+esc(d)+'</option>').join('');
 let S={token:'',role:'',homes:[]},busy=false,page='home',who='tenant',fstate='',dist='',sel='',want='',cat='';
-const CAT={house:{n:'Property',i:'🏠',per:'month',types:['Room','1 BHK','2 BHK','3 BHK','House','Shop','Office','Land']},car:{n:'Car',i:'🚗',per:'day',types:['Hatchback','Sedan','SUV','7 Seater']},bike:{n:'Bike',i:'🏍️',per:'day',types:['Bike','Scooter','Electric']}};
+const CAT={house:{n:'Home',i:'🏠',per:'month',types:['Room','1 BHK','2 BHK','3 BHK','House','Shop','Office','Land']},car:{n:'Car',i:'🚗',per:'day',types:['Hatchback','Sedan','SUV','7 Seater']},bike:{n:'Bike',i:'🏍️',per:'day',types:['Bike','Scooter','Electric']}};
 const info=c=>CAT[c]||CAT.house,isV=h=>h.cat==='car'||h.cat==='bike';
 const nameOf=h=>(isV(h)?h.title+' ('+h.type+')':h.type)+', '+h.area;
 const catTiles=()=>'<div class="cats">'+Object.keys(CAT).map(k=>go('<span>'+CAT[k].i+'</span>'+CAT[k].n+' Rentals','cat',cat===k&&page==='cat'?'on':'','data-cat="'+k+'"')).join('')+'</div>';
