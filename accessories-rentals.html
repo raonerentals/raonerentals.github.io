@@ -1,147 +1,210 @@
-
+```html
 <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Equipment & Accessories Rentals in India | RAONE RENTALS</title>
+<title>Equipment & Accessories Rentals in India | Camera, Generator, Tools | RAONE RENTALS</title>
 
-<meta name="description" content="Find equipment and accessories rentals across India including cameras, sound systems, generators, tents, furniture, tools and vehicle accessories on RAONE RENTALS.">
+<meta name="description" content="Find and post equipment and accessories rentals across India. Explore camera, sound system, generator, tent, furniture, tools, machinery and vehicle accessory rentals on RAONE RENTALS.">
 
+<meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://raonerentals.github.io/accessories-rentals.html">
-<meta name="robots" content="index,follow">
+
+<link rel="icon" href="https://raonerentals.github.io/favicon.ico">
+<link rel="apple-touch-icon" href="https://raonerentals.github.io/raone-logo.png">
+
+<meta name="theme-color" content="#193b60">
 
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="RAONE RENTALS">
 <meta property="og:title" content="Equipment & Accessories Rentals in India | RAONE RENTALS">
-<meta property="og:description" content="Explore equipment and accessories rental categories across India.">
+<meta property="og:description" content="Explore camera, sound system, generator, tent, furniture, tools and other equipment rental categories across India.">
 <meta property="og:url" content="https://raonerentals.github.io/accessories-rentals.html">
+<meta property="og:image" content="https://raonerentals.github.io/raone-logo.png">
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Equipment & Accessories Rentals in India | RAONE RENTALS">
+<meta name="twitter:description" content="Find and post camera, sound system, generator, furniture, tools and equipment rentals across India.">
+<meta name="twitter:image" content="https://raonerentals.github.io/raone-logo.png">
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "CollectionPage",
-  "name": "Equipment and Accessories Rentals in India",
-  "url": "https://raonerentals.github.io/accessories-rentals.html",
-  "description": "Explore equipment and accessories rental categories across India.",
-  "isPartOf": {
-    "@type": "WebSite",
-    "name": "RAONE RENTALS",
-    "url": "https://raonerentals.github.io/"
-  }
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://raonerentals.github.io/accessories-rentals.html#webpage",
+      "url": "https://raonerentals.github.io/accessories-rentals.html",
+      "name": "Equipment & Accessories Rentals in India | RAONE RENTALS",
+      "description": "Explore equipment and accessories rental categories including cameras, sound systems, generators, tents, furniture, tools and vehicle accessories across India.",
+      "isPartOf": {
+        "@id": "https://raonerentals.github.io/#website"
+      },
+      "about": [
+        {"@type": "Thing", "name": "Equipment rentals"},
+        {"@type": "Thing", "name": "Camera rentals"},
+        {"@type": "Thing", "name": "Sound system rentals"},
+        {"@type": "Thing", "name": "Generator rentals"},
+        {"@type": "Thing", "name": "Furniture rentals"},
+        {"@type": "Thing", "name": "Tools and machinery rentals"}
+      ],
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://raonerentals.github.io/accessories-rentals.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://raonerentals.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Equipment & Accessories Rentals",
+          "item": "https://raonerentals.github.io/accessories-rentals.html"
+        }
+      ]
+    }
+  ]
 }
 </script>
 
 <style>
-* {
-  box-sizing: border-box;
+:root {
+  color-scheme:light;
+  --navy:#193b60;
+  --blue:#326b9e;
+  --pale:#eef4fa;
+  --ink:#202b36;
+  --muted:#536579;
 }
-
+* { box-sizing:border-box; }
 body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  line-height: 1.65;
-  color: #202b36;
-  background: #f7f9fc;
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  line-height:1.7;
+  color:var(--ink);
+  background:#f7f9fc;
 }
-
 header {
-  background: linear-gradient(135deg,#193b60,#326b9e);
-  color: white;
-  padding: 40px 20px;
+  background:linear-gradient(135deg,#193b60,#326b9e);
+  color:white;
+  padding:40px 20px;
 }
-
 .container {
-  max-width: 900px;
-  margin: auto;
-  padding: 0 16px;
+  max-width:900px;
+  margin:0 auto;
+  padding:0 16px;
 }
-
+.brand {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-bottom:24px;
+}
+.brand img {
+  width:55px;
+  height:55px;
+  object-fit:contain;
+  border-radius:50%;
+}
+.brand strong {
+  font-size:1.2rem;
+  letter-spacing:.05em;
+}
 h1 {
-  font-size: clamp(30px,5vw,44px);
-  line-height: 1.2;
+  font-size:clamp(30px,5vw,44px);
+  line-height:1.2;
+  margin:10px 0;
 }
-
 h2 {
-  color: #1c3045;
-  font-size: 23px;
+  color:#1c3045;
+  font-size:23px;
+  line-height:1.3;
 }
-
+h3 {
+  margin:0 0 6px;
+  color:#25496d;
+  font-size:18px;
+}
+p {
+  margin:10px 0;
+  color:var(--muted);
+}
+header p { color:white; }
 section {
-  background: white;
-  padding: 22px;
-  margin: 20px 0;
-  border: 1px solid #e1e8f0;
-  border-radius: 12px;
+  background:white;
+  padding:22px;
+  margin:20px 0;
+  border:1px solid #e1e8f0;
+  border-radius:12px;
 }
-
+.breadcrumb {
+  font-size:14px;
+  margin:20px 0;
+  color:var(--muted);
+}
+.breadcrumb a { color:#234c78; }
 .buttons {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 20px;
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-top:20px;
 }
-
 .btn {
-  display: inline-block;
-  padding: 12px 18px;
-  background: white;
-  color: #234c78;
-  border-radius: 7px;
-  text-decoration: none;
-  font-weight: bold;
+  display:inline-block;
+  padding:12px 18px;
+  background:white;
+  color:#234c78;
+  border-radius:7px;
+  text-decoration:none;
+  font-weight:bold;
 }
-
 .btn.secondary {
-  background: #e9f1f8;
+  background:#e9f1f8;
 }
-
 .categories {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
-  gap: 12px;
-  margin-top: 16px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:12px;
+  margin-top:16px;
 }
-
 .category {
-  padding: 15px;
-  background: #eef4fa;
-  border: 1px solid #dce7f2;
-  border-radius: 9px;
-  font-weight: bold;
-  color: #25496d;
+  padding:15px;
+  background:#eef4fa;
+  border:1px solid #dce7f2;
+  border-radius:9px;
 }
-
+.category p {
+  font-size:14px;
+  margin:5px 0 0;
+}
 .note {
-  background: #f0f5fa;
-  border-left: 4px solid #789bbd;
+  background:#f0f5fa;
+  border-left:4px solid #789bbd;
 }
-
 footer {
-  padding: 25px 0;
-  color: #536579;
-  font-size: 14px;
+  padding:25px 0;
+  color:#536579;
+  font-size:14px;
 }
-
 footer nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px 18px;
-  margin-top: 12px;
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px 18px;
+  margin-top:12px;
 }
-
-footer a {
-  color: #234c78;
-}
-
+footer a { color:#234c78; }
 @media(max-width:520px) {
-  section {
-    padding: 18px;
-  }
-
+  section { padding:18px; }
   .btn {
-    width: 100%;
-    text-align: center;
+    width:100%;
+    text-align:center;
   }
 }
 </style>
@@ -152,6 +215,11 @@ footer a {
 <header>
 <div class="container">
 
+<div class="brand">
+  <img src="https://raonerentals.github.io/raone-logo.png" alt="RAONE RENTALS logo">
+  <strong>RAONE RENTALS</strong>
+</div>
+
 <p><strong>EQUIPMENT AND ACCESSORIES RENTALS</strong></p>
 
 <h1>Equipment &amp; Accessories Rentals in India</h1>
@@ -160,6 +228,12 @@ footer a {
 Looking to rent equipment or accessories for an event,
 business, production or project? RAONE RENTALS helps
 people discover and post rental requirements across India.
+</p>
+
+<p>
+Explore different equipment categories and rental listings.
+Availability, rental prices and terms are confirmed directly
+with the respective listing owner.
 </p>
 
 <div class="buttons">
@@ -177,48 +251,140 @@ Post a Rental Listing
 
 <main class="container">
 
+<div class="breadcrumb">
+<a href="https://raonerentals.github.io/">Home</a>
+› Equipment &amp; Accessories Rentals
+</div>
+
 <section>
-<h2>Equipment and Accessories Available by Category</h2>
+<h2>Camera and Photography Equipment Rentals</h2>
 
 <p>
-Explore the equipment type that best matches your requirement:
+Explore camera and photography equipment rental categories
+for photography, video production, events and other projects.
 </p>
 
 <div class="categories">
+<div class="category">
+<h3>Camera Rentals</h3>
+<p>Digital cameras and photography equipment.</p>
+</div>
 
-<div class="category">Camera Rentals</div>
+<div class="category">
+<h3>Video Camera Rentals</h3>
+<p>Video recording and production equipment.</p>
+</div>
 
-<div class="category">Sound System Rentals</div>
-
-<div class="category">Generator Rentals</div>
-
-<div class="category">Tent &amp; Chairs Rentals</div>
-
-<div class="category">Furniture Rentals</div>
-
-<div class="category">Tools &amp; Machines Rentals</div>
-
-<div class="category">Vehicle Accessories Rentals</div>
-
-<div class="category">Other Equipment &amp; Accessories</div>
-
+<div class="category">
+<h3>Camera Accessories</h3>
+<p>Lenses, tripods, lighting and related accessories.</p>
+</div>
 </div>
 </section>
 
 <section>
-<h2>Find Equipment Rentals Near Your Location</h2>
+<h2>Sound System and Event Equipment Rentals</h2>
 
 <p>
-Rental requirements and terms can differ by location and
-intended use. Use the RAONE RENTALS platform to explore
-listings by state and district.
+Find sound and event equipment rental categories for
+functions, celebrations, business events and productions.
+</p>
+
+<div class="categories">
+<div class="category">
+<h3>Sound System Rentals</h3>
+<p>Speakers, audio systems and related equipment.</p>
+</div>
+
+<div class="category">
+<h3>Microphone Rentals</h3>
+<p>Microphones and audio recording accessories.</p>
+</div>
+
+<div class="category">
+<h3>Lighting Equipment Rentals</h3>
+<p>Lighting equipment for events and productions.</p>
+</div>
+
+<div class="category">
+<h3>Tent and Chair Rentals</h3>
+<p>Tents, chairs and event arrangements.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Generator and Machinery Rentals</h2>
+
+<p>
+Explore equipment rental categories for construction,
+business operations, events and other work requirements.
+</p>
+
+<div class="categories">
+<div class="category">
+<h3>Generator Rentals</h3>
+<p>Generators for temporary power requirements.</p>
+</div>
+
+<div class="category">
+<h3>Tools and Machines Rentals</h3>
+<p>Tools, machines and general work equipment.</p>
+</div>
+
+<div class="category">
+<h3>Industrial Equipment Rentals</h3>
+<p>Equipment for suitable industrial and business projects.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Furniture and Other Accessories Rentals</h2>
+
+<p>
+Explore furniture and other equipment rental categories
+for homes, offices, events and business requirements.
+</p>
+
+<div class="categories">
+<div class="category">
+<h3>Furniture Rentals</h3>
+<p>Tables, chairs and other furniture items.</p>
+</div>
+
+<div class="category">
+<h3>Office Equipment Rentals</h3>
+<p>Equipment and accessories for office requirements.</p>
+</div>
+
+<div class="category">
+<h3>Vehicle Accessories Rentals</h3>
+<p>Vehicle-related accessories and equipment.</p>
+</div>
+
+<div class="category">
+<h3>Other Equipment Rentals</h3>
+<p>Other equipment and accessories rental requirements.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Find Equipment Rentals by Location in India</h2>
+
+<p>
+Explore equipment and accessories rental requirements
+across Indian states, districts, towns and cities.
+Different rental needs and terms may apply depending
+on the item and location.
 </p>
 
 <p>
-Before confirming, check the item's condition, included
-parts, setup or operator support, delivery charges,
-rental duration, deposit and other terms directly with
-the owner.
+Before confirming a rental, check the item's condition,
+make or model, included parts, delivery charges, setup
+or operator support, rental duration, deposit and
+payment terms directly with the owner.
 </p>
 </section>
 
@@ -226,25 +392,37 @@ the owner.
 <h2>Post Your Equipment or Accessories for Rent</h2>
 
 <p>
-Owners and rental service providers can use RAONE RENTALS
-to publish listings and connect with people looking for
-equipment.
+Equipment owners and rental service providers can use
+RAONE RENTALS to publish rental listings and connect
+with people looking for equipment.
 </p>
 
 <p>
 Include the correct item name, make or model, condition,
-location, clear photos, rental price, availability and
-contact information when creating a listing.
+location, clear photographs, rental price, availability
+and contact information when creating a listing.
+</p>
+</section>
+
+<section>
+<h2>Explore Equipment Rentals Across India</h2>
+
+<p>
+RAONE RENTALS helps users explore different equipment
+and accessories rental categories in one place.
+Browse listings and contact the respective listing owner
+to confirm availability and rental terms.
 </p>
 </section>
 
 <section class="note">
 <p>
-<strong>Important:</strong> This page is a category guide.
-It does not claim that a particular item is currently
-available. Check the latest listings and confirm condition,
-included accessories, rental terms and availability
-directly with the owner.
+<strong>Important:</strong>
+This page is a category guide. It does not guarantee
+that a particular item is currently available.
+Confirm item condition, included accessories, ownership,
+rental charges, availability and agreement terms directly
+with the owner before making a payment or booking.
 </p>
 </section>
 
@@ -253,26 +431,37 @@ directly with the owner.
 <footer class="container">
 
 <strong>RAONE RENTALS</strong>
-· Rentals across India
+· Equipment and accessories rentals across India
 · Vidyanagar, Karimnagar, Telangana
 
-<nav>
+<nav aria-label="Footer navigation">
+
 <a href="https://raonerentals.github.io/">Home</a>
 
-<a href="https://raonerentals.github.io/about.html">
-About Us
-</a>
+<a href="https://raonerentals.github.io/house-rentals.html">House Rentals</a>
 
-<a href="https://raonerentals.github.io/contact.html">
-Contact Us
-</a>
+<a href="https://raonerentals.github.io/car-rentals.html">Car Rentals</a>
 
-<a href="https://raonerentals.github.io/privacy.html">
-Privacy Policy
-</a>
+<a href="https://raonerentals.github.io/bike-rentals.html">Bike Rentals</a>
+
+<a href="https://raonerentals.github.io/agriculture-land-rentals.html">Land Rentals</a>
+
+<a href="https://raonerentals.github.io/heavy-vehicle-rentals.html">Heavy Vehicle Rentals</a>
+
+<a href="https://raonerentals.github.io/about.html">About Us</a>
+
+<a href="https://raonerentals.github.io/contact.html">Contact Us</a>
+
+<a href="https://raonerentals.github.io/privacy.html">Privacy Policy</a>
+
 </nav>
+
+<p style="margin-top:16px;">
+© 2027 RAONE RENTALS. All rights reserved.
+</p>
 
 </footer>
 
 </body>
 </html>
+```
