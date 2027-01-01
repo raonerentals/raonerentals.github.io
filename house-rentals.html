@@ -1,105 +1,358 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>House Rentals in India | RAONE RENTALS</title>
+<title>House Rentals in India | Find Houses & Flats for Rent | RAONE RENTALS</title>
 
-<meta name="description" content="Find and post houses for rent across India with RAONE RENTALS. Explore house rental options by state, district and location.">
+<meta name="description" content="Find and post house rental listings across India with RAONE RENTALS. Explore independent houses, flats, apartments and family homes by city, district and state.">
 
-<meta name="robots" content="index, follow">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
 <link rel="canonical" href="https://raonerentals.github.io/house-rentals.html">
 
-<meta property="og:title" content="House Rentals in India | RAONE RENTALS">
-<meta property="og:description" content="Find and post house rental listings across India.">
+<link rel="icon" href="https://raonerentals.github.io/favicon.ico">
+<link rel="apple-touch-icon" href="https://raonerentals.github.io/raone-logo.png">
+
+<!-- Open Graph SEO -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RAONE RENTALS">
+<meta property="og:title" content="House Rentals in India | Find Houses & Flats for Rent | RAONE RENTALS">
+<meta property="og:description" content="Explore independent houses, flats, apartments and family home rental listings across India with RAONE RENTALS.">
 <meta property="og:image" content="https://raonerentals.github.io/raone-logo.png">
 <meta property="og:url" content="https://raonerentals.github.io/house-rentals.html">
-<meta property="og:type" content="website">
 
+<!-- Twitter SEO -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="House Rentals in India | RAONE RENTALS">
+<meta name="twitter:description" content="Find and post houses, flats and apartments for rent across India. Explore rental listings by city, district and state.">
+<meta name="twitter:image" content="https://raonerentals.github.io/raone-logo.png">
+
+<!-- Structured Data -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebPage",
-  "name": "House Rentals in India",
-  "url": "https://raonerentals.github.io/house-rentals.html",
-  "description": "Find and post house rental listings across India.",
-  "isPartOf": {
-    "@type": "WebSite",
-    "name": "RAONE RENTALS",
-    "url": "https://raonerentals.github.io/"
-  },
-  "about": {
-    "@type": "Thing",
-    "name": "House Rentals"
-  }
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://raonerentals.github.io/house-rentals.html#webpage",
+      "name": "House Rentals in India | RAONE RENTALS",
+      "url": "https://raonerentals.github.io/house-rentals.html",
+      "description": "Find and post house rental listings across India. Explore independent houses, flats, apartments and family homes by city, district and state.",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "RAONE RENTALS",
+        "url": "https://raonerentals.github.io/"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "House Rentals"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://raonerentals.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "House Rentals",
+          "item": "https://raonerentals.github.io/house-rentals.html"
+        }
+      ]
+    }
+  ]
 }
 </script>
 
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#edf2f4;color:#10283a;line-height:1.7}
-header{background:linear-gradient(120deg,#071b2b,#14594f);color:white;text-align:center;padding:35px 18px}
-header img{width:85px;height:85px;border-radius:50%}
-h1{margin:10px 0;color:#ffdc8c}
-main{max-width:900px;margin:25px auto;padding:20px}
-section{background:white;padding:22px;margin-bottom:18px;border-radius:14px;border:1px solid #cbd7dc}
-h2{color:#087565}
-a.button{display:inline-block;background:#10283a;color:white;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:bold;margin:6px 4px}
-footer{text-align:center;padding:20px;background:#10283a;color:white}
-footer a{color:#ffdc8c}
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #edf2f4;
+  color: #10283a;
+  line-height: 1.7;
+}
+
+header {
+  background: linear-gradient(120deg, #071b2b, #14594f);
+  color: white;
+  text-align: center;
+  padding: 35px 18px;
+}
+
+header img {
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  object-fit: contain;
+}
+
+h1 {
+  margin: 10px 0;
+  color: #ffdc8c;
+}
+
+header p {
+  max-width: 750px;
+  margin: 8px auto;
+}
+
+main {
+  max-width: 900px;
+  margin: 25px auto;
+  padding: 20px;
+}
+
+section {
+  background: white;
+  padding: 22px;
+  margin-bottom: 18px;
+  border-radius: 14px;
+  border: 1px solid #cbd7dc;
+}
+
+h2 {
+  color: #087565;
+}
+
+a {
+  color: #087565;
+}
+
+a.button {
+  display: inline-block;
+  background: #10283a;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 6px 4px;
+}
+
+a.button:hover {
+  background: #14594f;
+}
+
+.breadcrumb {
+  max-width: 900px;
+  margin: 15px auto 0;
+  padding: 0 20px;
+  font-size: 14px;
+}
+
+.breadcrumb a {
+  text-decoration: none;
+}
+
+footer {
+  text-align: center;
+  padding: 25px 15px;
+  background: #10283a;
+  color: white;
+}
+
+footer a {
+  color: #ffdc8c;
+  text-decoration: none;
+  display: inline-block;
+  margin: 5px;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  main {
+    padding: 12px;
+  }
+
+  section {
+    padding: 18px;
+  }
+
+  header {
+    padding: 28px 15px;
+  }
+}
 </style>
+
 </head>
 
 <body>
+
 <header>
-<img src="https://raonerentals.github.io/raone-logo.png" alt="RAONE RENTALS logo">
+
+<img
+src="https://raonerentals.github.io/raone-logo.png"
+alt="RAONE RENTALS logo"
+width="85"
+height="85"
+>
+
 <h1>House Rentals in India</h1>
-<p>Find and post house rental listings across India.</p>
+
+<p>
+Find and post independent houses, flats, apartments and family home rental listings across India.
+</p>
+
 </header>
 
+<nav class="breadcrumb" aria-label="Breadcrumb">
+<a href="https://raonerentals.github.io/">Home</a>
+&gt; House Rentals
+</nav>
+
 <main>
-<section>
-<h2>Find Houses for Rent in India</h2>
-<p>Welcome to RAONE RENTALS, an online platform designed to help people find and post house rental listings across India.</p>
-<p>Explore rental options by state, district and location. Whether you are looking for a house, flat or independent home, start your search with RAONE RENTALS.</p>
-<a class="button" href="https://raonerentals.github.io/">Explore Rentals</a>
-</section>
 
 <section>
-<h2>House Rental Options</h2>
-<p>House rental requirements can vary by location and property type. Explore options such as:</p>
+
+<h2>Find Houses for Rent in India</h2>
+
+<p>
+Welcome to RAONE RENTALS, an online rental listing platform that helps people discover and post house rental listings across India.
+</p>
+
+<p>
+Explore houses, flats and apartments for rent by state, district and city. Find rental opportunities that match your family, residential and personal requirements.
+</p>
+
+<a class="button" href="https://raonerentals.github.io/">
+Explore Rental Listings
+</a>
+
+</section>
+
+
+<section>
+
+<h2>Types of Houses Available for Rent</h2>
+
+<p>
+Explore different residential property rental categories on RAONE RENTALS:
+</p>
+
 <ul>
 <li>Independent houses for rent</li>
-<li>Residential flats and apartments</li>
-<li>Family houses</li>
-<li>Rental homes in towns and cities</li>
+<li>Residential flats for rent</li>
+<li>Apartments for rent</li>
+<li>Family houses for rent</li>
+<li>Individual portions for rent</li>
+<li>Residential homes in towns and cities</li>
 </ul>
+
+<p>
+Property availability, rental prices, deposits and conditions depend on individual listings and property owners.
+</p>
+
 </section>
 
-<section>
-<h2>House Rentals by Location</h2>
-<p>Explore house rental options in different Indian states and districts through our platform.</p>
-<p>Our office is located in Vidyanagar, Karimnagar, Telangana. We aim to serve rental users across India.</p>
-</section>
 
 <section>
-<h2>Post Your House for Rent</h2>
-<p>Property owners can visit RAONE RENTALS to explore the platform and post their rental requirements.</p>
-<a class="button" href="https://raonerentals.github.io/">Visit RAONE RENTALS</a>
+
+<h2>House Rentals by Location in India</h2>
+
+<p>
+Explore house rental listings across Indian states, districts and cities. Find rental opportunities in major cities, towns and other locations through RAONE RENTALS.
+</p>
+
+<p>
+RAONE RENTALS is based in Vidyanagar, Karimnagar, Telangana, and aims to serve rental users across India.
+</p>
+
 </section>
 
+
 <section>
+
+<h2>Why Explore House Rentals on RAONE RENTALS?</h2>
+
+<p>
+RAONE RENTALS helps property owners and people looking for rental homes connect through an online rental listing platform.
+</p>
+
+<p>
+Explore residential rental listings by location and contact property owners directly to confirm property availability, rent, deposit and rental conditions.
+</p>
+
+</section>
+
+
+<section>
+
+<h2>Post Your House Rental Listing</h2>
+
+<p>
+Are you a property owner looking to rent out your house, flat or apartment? Visit RAONE RENTALS and submit your property rental details. Connect with people searching for rental homes across India.
+</p>
+
+<a class="button" href="https://raonerentals.github.io/">
+Post a House Rental Listing
+</a>
+
+</section>
+
+
+<section>
+
 <h2>Contact RAONE RENTALS</h2>
-<p>Customer Support: <a href="tel:+919652729260">9652729260</a></p>
-<p>Email: <a href="mailto:rameshantony99@gmail.com">rameshantony99@gmail.com</a></p>
-<p>Vidyanagar, Karimnagar, Telangana 505001, India.</p>
+
+<p>
+Customer Support:
+<a href="tel:+919652729260">9652729260</a>
+</p>
+
+<p>
+Email:
+<a href="mailto:rameshantony99@gmail.com">
+rameshantony99@gmail.com
+</a>
+</p>
+
+<p>
+Office Address: 10-2-100/2, Vidyanagar, Karimnagar, Telangana 505001, India.
+</p>
+
 </section>
+
 </main>
 
+
 <footer>
-<p>© 2026 RAONE RENTALS</p>
-<a href="https://raonerentals.github.io/">Home</a>
+
+<p>© 2027 RAONE RENTALS. All Rights Reserved.</p>
+
+<p>
+<a href="https://raonerentals.github.io/">Home</a> |
+
+<a href="https://raonerentals.github.io/house-rentals.html">House Rentals</a> |
+
+<a href="https://raonerentals.github.io/car-rentals.html">Car Rentals</a> |
+
+<a href="https://raonerentals.github.io/bike-rentals.html">Bike Rentals</a> |
+
+<a href="https://raonerentals.github.io/heavy-vehicle-rentals.html">Heavy Vehicle Rentals</a> |
+
+<a href="https://raonerentals.github.io/agriculture-land-rentals.html">Agriculture Land Rentals</a> |
+
+<a href="https://raonerentals.github.io/accessories-rentals.html">Accessories Rentals</a>
+</p>
+
 </footer>
+
 </body>
 </html>
