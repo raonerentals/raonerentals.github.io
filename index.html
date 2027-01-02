@@ -6,6 +6,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
+<!-- RAONE RENTALS PWA -->
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#10283a">
+
 <title>RAONE RENTALS | House, Car, Bike, Land & Equipment Rentals in India</title>
 
 <meta name="description" content="Find and post house, car, bike, land, heavy vehicle, agriculture land and equipment rental listings across India with RAONE RENTALS. Explore rentals by state and district.">
@@ -501,4 +505,15 @@ call('view');
 let first=false;try{first=!localStorage.getItem('rk_seen');localStorage.setItem('rk_seen','1')}catch(e){}
 extra('x_visit',{first:first,via:location.search.includes('via=share')}).catch(()=>{});
 $('share').onclick=()=>{extra('x_share').catch(()=>{});window.open('https://wa.me/?text='+encodeURIComponent(shareMsg()),'_blank')};
-</script></body></html>
+</script>
+<script>
+/* RAONE RENTALS: register the PWA service worker */
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/service-worker.js")
+      .then(() => console.log("RAONE RENTALS PWA ready"))
+      .catch(error => console.error("RAONE RENTALS service worker registration failed:", error));
+  });
+}
+</script>
+</body></html>
