@@ -1,4 +1,3 @@
-
 const CACHE_NAME = "raone-rentals-pwa-v2";
 const APP_URL = "/";
 
