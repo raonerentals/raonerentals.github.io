@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.raonerentals.app",
+        "sha256_cert_fingerprints": ["0C:5B:19:89:80:A9:3C:42:22:15:23:EA:02:86:B8:F0:F0:14:C4:57:70:DA:0B:23:A6:28:9A:85:F7:F0:7F:78"]
+      }
+    }]
