@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "raone-rentals-pwa-v1";
+const CACHE_NAME = "raone-rentals-pwa-v2";
 const APP_URL = "/";
 
 self.addEventListener("install", event => {
@@ -15,7 +15,10 @@ self.addEventListener("activate", event => {
     caches.keys().then(keys =>
       Promise.all(
         keys
-          .filter(key => key !== CACHE_NAME)
+          .filter(key =>
+            key.startsWith("raone-rentals-pwa-") &&
+            key !== CACHE_NAME
+          )
           .map(key => caches.delete(key))
       )
     ).then(() => self.clients.claim())
@@ -33,10 +36,11 @@ self.addEventListener("fetch", event => {
     event.respondWith(
       fetch(request)
         .then(response => {
-          const copy = response.clone();
-          caches.open(CACHE_NAME).then(cache =>
-            cache.put(APP_URL, copy)
-          );
+          if (response.ok) {
+            const copy = response.clone();
+            caches.open(CACHE_NAME)
+              .then(cache => cache.put(APP_URL, copy));
+          }
           return response;
         })
         .catch(() => caches.match(APP_URL))
@@ -51,9 +55,8 @@ self.addEventListener("fetch", event => {
       return fetch(request).then(response => {
         if (response.ok) {
           const copy = response.clone();
-          caches.open(CACHE_NAME).then(cache =>
-            cache.put(request, copy)
-          );
+          caches.open(CACHE_NAME)
+            .then(cache => cache.put(request, copy));
         }
         return response;
       });
