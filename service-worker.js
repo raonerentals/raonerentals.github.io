@@ -30,7 +30,7 @@ self.addEventListener("fetch", event => {
 
   if (request.method !== "GET") return;
   if (url.origin !== self.location.origin) return;
-
+if (url.pathname.endsWith(".apk")) return; // always download the latest app
   if (request.mode === "navigate") {
     event.respondWith(
       fetch(request)
