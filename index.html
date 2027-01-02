@@ -5,7 +5,6 @@
 <base target="_top">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-
 <!-- RAONE RENTALS PWA -->
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="theme-color" content="#10283a">
@@ -505,8 +504,7 @@ call('view');
 let first=false;try{first=!localStorage.getItem('rk_seen');localStorage.setItem('rk_seen','1')}catch(e){}
 extra('x_visit',{first:first,via:location.search.includes('via=share')}).catch(()=>{});
 $('share').onclick=()=>{extra('x_share').catch(()=>{});window.open('https://wa.me/?text='+encodeURIComponent(shareMsg()),'_blank')};
-</script>
-<script>
+</script><script>
 /* RAONE RENTALS: register the PWA service worker */
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", () => {
