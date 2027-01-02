@@ -318,11 +318,19 @@ nav button.on,nav button:hover{background:#d6a84f;color:#10283a;border-color:#f5
 #official{margin-top:12px;text-align:center}
 #official summary{cursor:pointer;font-weight:800}
 #official #ceo,#official #adm2{position:static;width:100%;margin:8px 0 0;padding:12px;text-align:center}
+/* Download App button above Login / Register */
+#apkdl{position:absolute;top:10px;right:10px;padding:9px 16px;font-size:.82rem;font-weight:800;line-height:1.2;text-decoration:none;background:#ffdc87;color:#171916;border-radius:999px;box-shadow:0 8px 24px #0003}
+.banner #adm{top:56px!important}
 </style>
 <script src="https://checkout.razorpay.com/v1/checkout.js"></script></head><body>
-<header class="banner"><button id="adm" data-go="who" data-nav>Login / Register</button>
+<header class="banner"><a id="apkdl" href="/RAONE_RENTALS.apk?v=1" download="RAONE_RENTALS.apk">⬇ Download App</a><button id="adm" data-go="who" data-nav>Login / Register</button>
 <img src="favicon.png" alt="RAONE RENTALS logo" width="96" height="96" style="display:block;border-radius:50%;margin:44px 0 10px">
 <h1>RAONE RENTALS</h1><p>Find and post house, car, bike, land, heavy vehicle and equipment rentals across India.</p></header>
+<script>
+// Hide the download button inside the installed app
+try{if(document.referrer.indexOf('android-app://com.raonerentals.app')===0)sessionStorage.setItem('inApp','1');
+if(sessionStorage.getItem('inApp')||matchMedia('(display-mode: standalone)').matches)document.getElementById('apkdl').remove()}catch(e){}
+</script>
 <main class="wrap"><div id="app">Loading...</div> 
 <div class="panel">Help desk: <a href="tel:9652729260">9652729260</a><br><a href="mailto:rameshantony99@gmail.com">rameshantony99@gmail.com</a><p>Vidyanagar, Karimnagar, Telangana 505001</p><p><a href="https://raonerentals.github.io/about.html" target="_top">About Us</a> · <a href="https://raonerentals.github.io/contact.html" target="_top">Contact Us</a> · <a href="https://raonerentals.github.io/pricing.html" target="_top">Pricing</a> · <a href="https://raonerentals.github.io/terms.html" target="_top">Terms & Conditions</a> · <a href="https://raonerentals.github.io/privacy.html" target="_top">Privacy Policy</a> · <a href="https://raonerentals.github.io/refund.html" target="_top">Refund & Cancellation</a> · <a href="https://raonerentals.github.io/house-rentals.html" target="_top">House Rentals</a> · <a href="https://raonerentals.github.io/car-rentals.html" target="_top">Car Rentals</a> · <a href="https://raonerentals.github.io/bike-rentals.html" target="_top">Bike Rentals</a> · <a href="https://raonerentals.github.io/heavy-vehicle-rentals.html" target="_top">Heavy Vehicle Rentals</a> · <a href="https://raonerentals.github.io/agriculture-land-rentals.html" target="_top">Agriculture Land Rentals</a> · <a href="https://raonerentals.github.io/accessories-rentals.html" target="_top">Accessories Rentals</a> · <a href="https://raonerentals.github.io/costume-rentals.html" target="_top">Costume Dress Rentals</a> · <a id="callcare" href="tel:+919652729260">📞 Customer Service</a></p><button type="button" id="share" class="alt">Share RAONE RENTALS</button><details id="official"><summary>Official Use</summary><button type="button" id="ceo" data-go="admin" data-nav>CEO</button><button type="button" id="adm2" data-go="alogin" data-nav>Admin</button></details></div></main>
 <p id="msg" role="status"></p>
